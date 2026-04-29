@@ -94,7 +94,7 @@ class DeepfakeDetectorCNN(nn.Module):
 class DeepfakeDetectionEngine:
     """Engine for training and inference of deepfake detection"""
     
-    def __init__(self, device='cpu', lr=0.001, epochs=50, image_size=224):
+    def __init__(self, device='cpu', lr=0.001, epochs=20, image_size=224):
         self.device = device
         self.lr = lr
         self.epochs = epochs

@@ -3,7 +3,7 @@
 # Core Data Science & ML Libraries
 # pytorch>=2.0.0
 torch>=2.0.0
-torch-vision>=0.15.0
+torchvision>=0.15.0
 transformers>=4.30.0
 torchvision>=0.15.0
 
